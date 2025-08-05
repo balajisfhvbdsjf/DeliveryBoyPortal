@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\Validators\" />
+    <Folder Include="Common\Mappings\" />
+    <Folder Include="Common\Exceptions\" />
+    <Folder Include="Common\Interfaces\" />
+    <Folder Include="Features\Customers\" />
+    <Folder Include="Features\Admins\" />
+    <Folder Include="Features\Support\" />
+    <Folder Include="Features\Payments\" />
+    <Folder Include="Features\Ratings\" />
+    <Folder Include="Features\Notifications\" />
+    <Folder Include="Features\Orders\" />
+    <Folder Include="Features\DeliveryBoys\" />
+    <Folder Include="DTOs\" />
+    <Folder Include="Behaviors\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DeliveryBoyPortal.Domain\DeliveryBoyPortal.Domain.csproj" />
+    <ProjectReference Include="..\DeliveryBoyPortal.Shared\DeliveryBoyPortal.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
